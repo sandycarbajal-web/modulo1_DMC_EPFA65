@@ -16,4 +16,12 @@ if modulo == "Listas":
   lista = list(range(inicio_lista, fin_lista))
   st.write(lista)
 
+elif modulo == "Arreglos":
+  st.write ("Se encuentra en el Módulo Arreglos")
+
+elif modulo == "Funciones":
+  st.write ("Se encuentra en el Módulo Funciones")
+
+else:
+  st.write ("Se encuentra en el Módulo POO")
 
