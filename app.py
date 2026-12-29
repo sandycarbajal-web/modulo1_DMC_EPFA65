@@ -16,7 +16,6 @@ st.sidebar.title("Parámetros")
 
 st.write("Elaborado por: Sandy Giulianna Carbajal Orihuela")
 st.write("2027")
-st.image("Python_logo.png", width = 300)
 
 modulo = st.sidebar.selectbox("Seleecione un módulo", ["Ejercicio 1", "Ejercicio 2", "Ejercicio 3","Ejercicio 4"])
 
