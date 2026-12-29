@@ -3,7 +3,8 @@ import numpy as np
 import libreria_funciones as lf
 
 st.title("Especialización en Python por Analytics Ed. 65")
-st.title("Módulo 1 - Python Fundamentals")
+st.header("header")
+st.subheader("subheader")
 
 st.sidebar.image("DMC.png", width = 200)
 st.sidebar.title("Parámetros")
