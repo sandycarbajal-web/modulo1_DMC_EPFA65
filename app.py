@@ -3,13 +3,13 @@ import numpy as np
 import libreria_funciones as lf
 
 # Crea 2 columnas: la primera es 3 veces más ancha que la segunda
-col1, col2 = st.columns([3, 1], vertical_alignment="center")
+col1, col2 = st.columns([3, 2], vertical_alignment="center")
 
 with col1:
     st.title("Especialización en Python por Analytics Ed. 65")
 
 with col2:
-    st.image("Python_logo.png", width=200)
+    st.image("Python_logo.png", width=300)
 
 st.sidebar.image("DMC.png", width = 200)
 st.sidebar.title("Parámetros")
